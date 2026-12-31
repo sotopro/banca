@@ -6,7 +6,12 @@
     "start": "ng serve",
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
-    "test": "ng test"
+    "test": "ng test",
+    "format": "bun fmt --no-script .",
+    "format:check": "bun fmt --no-script --check .",
+    "format:prettier": "prettier --check .",
+    "typecheck": "bun check --no-script -p tsconfig.app.json",
+    "typecheck:tsc": "tsc --noEmit -p tsconfig.app.json"
   },
   "private": true,
   "packageManager": "npm@11.19.1",
@@ -24,6 +29,7 @@
     "@angular/build": "^22.2.7",
     "@angular/cli": "^22.2.7",
     "@angular/compiler-cli": "^22.2.0",
+    "bun": "1.5.0",
     "prettier": "^3.8.1",
     "typescript": "~6.0.2"
   }
