@@ -36,6 +36,18 @@ ng build
 
 This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
 
+## Formatting and type checking
+
+These scripts run with [Bun](https://bun.com) 1.5.0, pinned in `package.json`. Node runs everything else.
+
+```bash
+npm run format        # format every file (rules in .prettierrc)
+npm run format:check  # list unformatted files without writing
+npm run typecheck     # type check the .ts files of the app
+```
+
+`npm run typecheck` does not read the Angular templates: only the Angular compiler checks them, so run `ng build` as well. `npm run format:prettier` and `npm run typecheck:tsc` run the same checks with Prettier and TypeScript.
+
 ## Running unit tests
 
 To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
